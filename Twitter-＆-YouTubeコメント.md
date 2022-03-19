@@ -31,6 +31,7 @@ https://github.com/love-swift-kotlin/love-swift-kotlin
 ## できればシェア
 
 次の登壇者の紹介（これをやると後でTwitterのタイムライン見た時にどのコメントが誰の発表に当てられたものかわかりやすくなる）
+タイトルスライドのキャプチャとか添付できるとなおよし！
 ```
 次の談義は「タイトル」by @xxx さん！
 #love_xxx
